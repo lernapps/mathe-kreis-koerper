@@ -9,11 +9,6 @@ blocks:
     blocks:
       - type: text
         text: "Das brauchst du für dieses Kapitel: Du rechnest mit Längen und Flächen, mit Dezimalzahlen und mit Sinus, Kosinus und Tangens. Zu jedem Thema gibt es die wichtigsten Wörter und ein Beispiel. Zwei Aufgaben auf der Seite zeigen dir, ob du bereit bist. Sie zählen nichts und werden nicht gespeichert."
-      - type: text
-        text: "Außerdem brauchst du für den ganzen Kurs zwei Wörter vom Kreis."
-      - type: definition
-        term: Radius und Durchmesser
-        explanation: "Beim Kreis ist der Radius $r$ der Abstand vom Mittelpunkt zum Rand. Der Durchmesser $d$ geht durch den Mittelpunkt von Rand zu Rand und ist doppelt so lang: $d = 2 \\cdot r$. Ein Kreis mit $r = 3$\u00a0cm hat $d = 6$\u00a0cm."
   - type: section
     id: flaeche-umfang
     title: "Fläche und Umfang: Rechteck, Quadrat"

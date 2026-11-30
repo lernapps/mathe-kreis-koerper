@@ -7,6 +7,9 @@ blocks:
     id: einstieg
     title: Wie oft passt der Durchmesser in den Umfang?
     blocks:
+      - type: definition
+        term: Radius und Durchmesser
+        explanation: "Beim Kreis ist der Radius $r$ der Abstand vom Mittelpunkt zum Rand. Der Durchmesser $d$ geht durch den Mittelpunkt von Rand zu Rand und ist doppelt so lang: $d = 2 \\cdot r$. Ein Kreis mit $r = 3$\u00a0cm hat $d = 6$\u00a0cm."
       - type: text
         text: "Wenn du wissen willst, wie lang der Rand eines Kreises ist, musst du ihn nicht abrollen und messen. Zwischen Rand und Durchmesser gibt es eine feste Beziehung. Du findest sie, indem du einige runde Dinge misst."
       - type: text
